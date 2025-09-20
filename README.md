@@ -1,6 +1,6 @@
 # Wireshark-Traffic-Analysis
 🔹 Objective
-    Analyze packet captures to detect suspicious activity and learn to differentiate normal vs malicious traffic.
+- Analyze packet captures to detect suspicious activity and learn to differentiate normal vs malicious traffic.
 
 🔹 Tools Used
 - Wireshark
